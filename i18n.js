@@ -47,6 +47,8 @@ const I18N = {
     copyUnavailable: "Copy is unavailable in this browser. You can copy the invitation URL from the address bar.",
     shareMessage: "You are invited to the wedding of Taranpreet Kaur and Harjasjot Singh.",
     saveInvitation: "Print / save invitation",
+    studioPrefix: "Wedding Films & Photography By",
+    followInstagram: "Follow us on Instagram",
   },
   pa: {
     gateTitle: "ਵਿਆਹ ਦਾ ਸੱਦਾ",
@@ -96,5 +98,7 @@ const I18N = {
     copyUnavailable: "ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਕਾਪੀ ਉਪਲਬਧ ਨਹੀਂ। ਤੁਸੀਂ ਐਡਰੈੱਸ ਬਾਰ ਤੋਂ ਸੱਦੇ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰ ਸਕਦੇ ਹੋ।",
     shareMessage: "ਤਰਨਪ੍ਰੀਤ ਕੌਰ ਅਤੇ ਹਰਜਸਜੋਤ ਸਿੰਘ ਦੇ ਵਿਆਹ ਦਾ ਸੱਦਾ।",
     saveInvitation: "ਸੱਦਾ ਛਾਪੋ / ਸੰਭਾਲੋ",
+    studioPrefix: "ਵਿਆਹ ਦੀਆਂ ਫਿਲਮਾਂ ਅਤੇ ਫੋਟੋਗ੍ਰਾਫੀ",
+    followInstagram: "ਇੰਸਟਾਗ੍ਰਾਮ 'ਤੇ ਫਾਲੋ ਕਰੋ",
   },
 };

@@ -4,6 +4,12 @@ const CONFIG = {
     monogram: "assets/monogram.PNG",
     song: "assets/song.mp3",
   },
+  studio: {
+    prefix: "Wedding Films & Photography By",
+    name: "NATIONAL VIDEO",
+    tagline: "Capturing moments. Creating memories.",
+    instagramUrl: "https://www.instagram.com/national_video_aps/",
+  },
   siteUrl: "",
   couple: {
     bride: { en: "Taranpreet Kaur", pa: "ਤਰਨਪ੍ਰੀਤ" },

@@ -27,6 +27,9 @@
       button.textContent = language === "en" ? "ਪੰਜਾਬੀ" : "English";
       button.setAttribute("aria-label", language === "en" ? "Switch to Punjabi" : "Switch to English");
     });
+    $(".studio-name").textContent = CONFIG.studio.name;
+    $(".studio-tagline").textContent = CONFIG.studio.tagline;
+    $(".studio-instagram").href = CONFIG.studio.instagramUrl;
     $("#scratch-surface").setAttribute("aria-label", translations.scratchAria);
     syncMusicControl();
     if (usingFallbackMusic) $("#music-status").textContent = translations.musicFallback;
